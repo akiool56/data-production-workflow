@@ -1,0 +1,44 @@
+# v3.3: L1探索型Profile — 冻结，不随L2改动而变化
+
+l1_definition:
+  name: L1探索型
+  core_positioning: 用户把AI当独立工具，快速检索、理解、汇总、初步判断。
+  task_type_field: L1探索型
+
+l1_rules:
+  attachment:
+    min: 0
+    max: 3
+    pdf_ratio_min: 0.40
+    no_attachment_ratio: 0.40
+
+  topic:
+    min_chars: 200
+    max_chars: 500
+    single_paragraph: true
+
+  steps:
+    min: 5
+    max: 8
+
+  checklist:
+    min: 7
+    max: 9
+    all_start_with: "是否"
+
+  human_time:
+    min_hours: 4
+    max_hours: 8
+
+  expert_years: "3-5年"
+
+  output_format:
+    rotation_based: true
+    uid_modulo: 6
+    formats:
+      - XLSX/Excel
+      - DOCX/Word
+      - HTML
+      - PPTX/PPTX演示文稿
+      - JSON/JSON数据文件
+      - Markdown/Markdown简报

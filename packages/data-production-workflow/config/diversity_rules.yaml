@@ -1,0 +1,28 @@
+# v3.3: 同批次去重规则
+
+batch_diversity:
+  check_opening_first_10_chars: true
+  warn_if_opening_duplicate: true
+  min_domains_per_batch: 6
+  max_same_opening_mode_ratio: 0.20
+  max_same_tone_ratio: 0.30
+  max_same_subject_type_ratio: 0.25
+  max_same_core_conflict_ratio: 0.20
+  max_same_output_format_ratio: 0.40
+  max_same_trigger_event_ratio: 0.20
+
+rewrite_if:
+  - "开头10字与已有题雷同"
+  - "连续两个题使用同一种开头方式"
+  - "多题都写'某企业正在准备'"
+  - "多题都写'团队希望先看清楚'"
+  - "只换行业但任务结构一致"
+  - "只换城市但业务矛盾一致"
+  - "附件组合高度相似"
+  - "产物表达高度相似"
+
+similarity_thresholds:
+  skeleton_similarity: 0.82
+  topic_text_similarity: 0.86
+  core_task_similarity: 0.88
+  trigger_conflict_similarity: 0.84

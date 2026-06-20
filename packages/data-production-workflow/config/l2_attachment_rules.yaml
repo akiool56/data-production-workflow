@@ -1,0 +1,61 @@
+# v3.3: L2流程型附件规则
+
+l2_attachment_rules:
+  target_count:
+    min: 4
+    max: 8
+    preferred: 5-8
+
+  shared_pool:
+    use_shared_attachment_pool: true
+    use_shared_dedup: true
+    used_attachment_cannot_reuse: true
+    duplicate_check_scope:
+      - l1_history
+      - l2_history
+      - current_batch
+
+  required_mix:
+    allowed_types:
+      - PDF
+      - DOCX
+      - XLSX
+      - CSV
+      - JSON
+      - HTML
+      - TXT
+      - Markdown
+      - API文档
+      - 日志
+      - 截图
+    preferred_mix:
+      - 至少1个政策、规则、标准或权威报告类附件
+      - 至少1个业务数据、表格、台账、明细或样本类附件
+      - 至少1个可用于交叉验证的外部公开资料
+      - 根据题型选择文案、合同、访谈、日志、代码、网页或产品材料
+
+  l2_attachment_roles:
+    policy_or_rule: 支撑合规、制度、行业边界。
+    data_table: 支撑测算、归因、对比、指标口径。
+    case_or_benchmark: 支撑竞品、类案、行业体例。
+    internal_material: 支撑具体业务场景和决策条件。
+    output_template: 支撑最终文件格式、章节结构、字段要求。
+    evidence_source: 支撑关键事实、数字、日期、政策和引用。
+
+  reject_if:
+    - 附件只是宏观背景，无法支撑具体决策。
+    - 附件与题目行业错位。
+    - 附件之间信息重复，不能形成互补。
+    - 附件数据与题目要求冲突。
+    - 附件为AI合成或无法核验。
+    - 附件链接为首页而非具体文件。
+    - 附件下载失败或不可打开。
+    - 附件已经在L1或L2历史题中使用过。
+    - 英文附件过多且不是必要来源。
+
+  description_style:
+    - 附件内容字段要说明每个附件能支撑什么环节。
+    - 附件描述要短，不要长篇复述。
+    - 题目正文不要机械写附件1至附件8。
+    - 如果是内部脱敏附件，要说明脱敏但核心逻辑未变。
+    - 如果附件之间口径冲突，题目或checklist要要求模型识别冲突。

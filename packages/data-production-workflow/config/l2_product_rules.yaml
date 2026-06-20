@@ -1,0 +1,74 @@
+# v3.3: L2流程型产物规则
+
+l2_product_rules:
+  product_required: true
+  editable_first: true
+
+  allowed_formats:
+    - DOCX
+    - XLSX
+    - CSV
+    - PPTX
+    - Markdown
+    - HTML
+    - JSON
+    - YAML
+    - 代码项目
+    - 工作流配置
+    - trace/runbook
+
+  preferred_by_task:
+    legal_analysis:
+      format: DOCX
+      content: 法律分析报告、证据清单、赔偿测算、路径建议。
+    investment_memo:
+      format: DOCX + XLSX if needed
+      content: 投资备忘录、风险清单、估值测算、交易建议。
+    operations_review:
+      format: Markdown or DOCX + XLSX
+      content: 复盘报告、指标表、归因结论、策略建议。
+    dashboard:
+      format: HTML
+      content: 可打开、可编辑、含交互状态的数据看板。
+    product_workflow:
+      format: Markdown or JSON or HTML
+      content: PRD、流程图、规则表、可运行原型。
+    education_strategy:
+      format: DOCX
+      content: 战略报告、评估工具、能力图谱、路线图。
+    finance_or_quant:
+      format: XLSX or HTML
+      content: 测算表、公式说明、数据来源、图表。
+    compliance:
+      format: DOCX or Markdown + XLSX
+      content: 风险分级、依据条款、整改建议、责任分工。
+
+  product_description_must_include:
+    - 文件格式
+    - 文件标题
+    - 主要章节或主要表
+    - 关键字段或核心模块
+    - 可编辑性要求
+    - 核验要求
+    - 自检要求
+
+  html_requirements:
+    must_be_openable: true
+    must_be_editable: true
+    must_include_interaction_state: true
+    must_include_empty_state_or_error_state_when_relevant: true
+    must_be_mobile_readable: true
+    no_text_overlap: true
+    use_real_or_task_provided_data: true
+
+  xlsx_requirements:
+    formulas_not_static_when_calculation_needed: true
+    include_assumption_sheet: true
+    include_source_sheet: true
+    include_summary_sheet: true
+
+  docx_requirements:
+    structured_headings: true
+    include_tables_when_needed: true
+    include_evidence_or_citation_notes: true
+    include_risk_and_limitations: true

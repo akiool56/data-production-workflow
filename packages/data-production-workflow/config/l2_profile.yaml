@@ -1,0 +1,56 @@
+# v3.3: L2流程型Profile — 核心定义与规则
+
+l2_definition:
+  name: L2流程型
+  core_positioning: 用户已把AI嵌入真实业务流程，但关键判断仍由人把关。
+  task_type_field: L2流程型
+  goal:
+    - 专业可交付
+    - 格式稳定
+    - 可编辑
+    - 可核验
+    - 多附件读取
+    - 结构化分析
+    - 产物生成
+    - 产物自检
+
+l2_vs_l1:
+  l1:
+    purpose: 快速检索、理解、汇总、初步判断或草稿。
+    attachment_count: 0-3
+    steps: 5-8
+    checklist: 7-9
+    output: 可模糊，轻量产物即可。
+    topic_style: 短prompt，模型自行补充来源。
+    complexity: 低到中等。
+    human_time: 4-8h
+    expert_years: 3-5年
+  l2:
+    purpose: 嵌入真实业务流程，完成可交付底稿。
+    attachment_count: 4-8
+    steps: 5-9
+    checklist: 7-10
+    output: 必须明确具体格式和内容。
+    topic_style: 真实流程任务，包含关键要求、约束、验收边界。
+    complexity: 中高。
+    human_time: 8-24h
+    expert_years: 5-8年
+  must_include:
+    - 多附件读取
+    - 多阶段任务
+    - 结构化分析
+    - 明确产物格式
+    - 明确产物内容
+    - 产物自检
+    - 可核验来源
+    - 事实、推断、不确定信息区分
+
+isolation_rules:
+  - L2配置不能覆盖L1配置。
+  - L2步骤数量规则不能影响L1。
+  - L2附件数量规则不能影响L1。
+  - L2产物必填规则不能影响L1。
+  - L1快评规则不能降低L2质量门槛。
+  - 共用附件池时，附件去重结果对L1和L2都生效。
+  - L2已用附件对L1也标记为已用。
+  - L1已用附件对L2也标记为已用。

@@ -1,0 +1,63 @@
+# 数据生产流水线 — L1 批量生产配置 (batch_size=3)
+# 用于验证小批量生产的稳定性、搜索多样性、去同质化能力。
+# 允许部分失败，但必须记录所有失败原因。
+
+mode: l1
+batch_size: 3
+start_uid: 1
+batch_name: "L1批量_0619"
+seed: 43
+
+search:
+  enabled: true
+  engine: "multi_source"
+  max_queries: 30
+  n_target_attachments: 2
+  max_foreign: 1
+  score_threshold: 45
+  enable_visited_domains: true
+  enable_search_log: true
+
+attachments:
+  download: true
+  validate_header: true
+  validate_content: true
+  dedup: true
+  build_document_card: true
+  content_reading: true
+  min_content_chars: 100
+  log_pool: true
+
+generation:
+  topic_design: true
+  skeleton_first: true
+  style_injection: true
+  temperature_min: 0.78
+  temperature_max: 0.95
+  min_chars: 200
+  max_chars: 500
+  single_paragraph: true
+
+quality:
+  ai_smell_detection: true
+  topic_quality_check: true
+  diversity_check: true
+  self_check: true
+  format_normalization: true
+  attachment_url_fix: true
+  strict_mode: false                    # 非严格模式：自检不通过仍输出，不中断
+
+output:
+  csv: true
+  json: true
+  folder_per_question: true
+  batch_summary: true
+  production_report: true
+  output_dir: "data/outputs/"
+  batch_logs_dir: "data/batch_logs/"
+
+error_handling:
+  fail_fast: false                      # 单题失败不中断整批
+  record_all_failures: true
+  no_silent_failures: true
+  exit_code_on_failure: true            # 有失败时返回非0 exit code

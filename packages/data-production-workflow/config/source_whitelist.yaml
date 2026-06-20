@@ -1,0 +1,53 @@
+# v3.3: 权威来源白名单 — 优先级从高到低
+
+priority_domains:
+  - gov.cn
+  - stats.gov.cn
+  - caict.ac.cn
+  - nmpa.gov.cn
+  - cmde.org.cn
+  - mofcom.gov.cn
+  - samr.gov.cn
+  - ndrc.gov.cn
+  - miit.gov.cn
+  - pbc.gov.cn
+  - nfra.gov.cn
+  - csrc.gov.cn
+  - sse.com.cn
+  - szse.cn
+  - hkexnews.hk
+  - moe.gov.cn
+  - nhc.gov.cn
+  - edu.cn
+  - org.cn
+  - com.cn
+
+authority_levels:
+  high:
+    - gov.cn
+    - stats.gov.cn
+    - caict.ac.cn
+    - nmpa.gov.cn
+    - cmde.org.cn
+    - sse.com.cn
+    - szse.cn
+    - hkexnews.hk
+    - pbc.gov.cn
+    - nfra.gov.cn
+    - csrc.gov.cn
+    - moe.gov.cn
+    - nhc.gov.cn
+  medium:
+    - 行业协会
+    - 上市公司官网
+    - 咨询机构官网
+    - 高校官网
+    - 研究院官网
+  low:
+    - 新闻媒体
+    - 公众号转载
+    - 知乎
+    - 微博
+    - CSDN
+    - 文库下载站
+    - 网盘聚合站

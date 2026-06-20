@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "skills": {
+    "online-search": {
+      "name": "Online Search",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=online-search",
+      "source": "community",
+      "version": "1.0.0",
+      "installedAt": "2026-05-19T15:50:30Z"
+    },
+    "tencent-docs": {
+      "name": "腾讯文档 TENCENT DOCS",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=tencent-docs",
+      "source": "community",
+      "version": "1.0.33",
+      "installedAt": "2026-05-19T15:50:51Z"
+    },
+    "multi-search-engine": {
+      "name": "Multi Search Engine",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=multi-search-engine",
+      "source": "community",
+      "version": "2.1.3",
+      "installedAt": "2026-05-19T15:51:08Z"
+    },
+    "news-summary": {
+      "name": "News Summary",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=news-summary",
+      "source": "community",
+      "version": "1.0.1",
+      "installedAt": "2026-05-19T15:51:10Z"
+    },
+    "imap-smtp-email": {
+      "name": "imap-smtp-email",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=imap-smtp-email",
+      "source": "community",
+      "version": "0.0.13",
+      "installedAt": "2026-05-19T15:51:29Z"
+    },
+    "browser-cdp": {
+      "name": "browser-cdp",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=browser-cdp",
+      "source": "community",
+      "version": "1.0.0",
+      "installedAt": "2026-05-19T15:51:31Z"
+    },
+    "find-skills": {
+      "name": "Find Skills",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=find-skills",
+      "source": "community",
+      "version": "0.1.0",
+      "installedAt": "2026-05-19T15:51:45Z"
+    },
+    "qclaw-text-file": {
+      "name": "Qclaw Text File",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=qclaw-text-file",
+      "source": "community",
+      "version": "1.0.0",
+      "installedAt": "2026-05-19T15:51:45Z"
+    },
+    "frontend-design": {
+      "name": "Frontend Design",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=frontend-design",
+      "source": "community",
+      "version": "1.0.0",
+      "installedAt": "2026-05-19T15:52:00Z"
+    },
+    "neodata-financial-search": {
+      "name": "Neodata Financial Search",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=neodata-financial-search",
+      "source": "community",
+      "version": "1.0.0",
+      "installedAt": "2026-05-19T15:52:00Z"
+    },
+    "weiyun": {
+      "name": "微云",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=weiyun",
+      "source": "community",
+      "version": "1.0.4",
+      "installedAt": "2026-05-19T15:52:17Z"
+    },
+    "aippt": {
+      "name": "aippt",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=aippt",
+      "source": "community",
+      "version": "1.0.7",
+      "installedAt": "2026-05-19T15:52:38Z"
+    },
+    "persona-switch": {
+      "name": "Persona Switch",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=persona-switch",
+      "source": "community",
+      "version": "1.0.0",
+      "installedAt": "2026-05-19T15:52:39Z"
+    }
+  }
+}

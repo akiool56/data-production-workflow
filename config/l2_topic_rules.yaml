@@ -1,0 +1,64 @@
+# v3.3: L2流程型题目结构规则
+
+l2_topic_rules:
+  skeleton_schema:
+    required_fields:
+      - uid
+      - domain_level_1
+      - domain_level_2
+      - domain_level_3
+      - expert_profile
+      - business_scenario
+      - trigger_event
+      - materials_state
+      - main_workflow
+      - single_core_goal
+      - key_constraints
+      - data_or_source_constraints
+      - calculation_or_formula_constraints
+      - output_format
+      - output_content
+      - acceptance_points
+      - failure_handling
+      - no_fabrication_boundary
+      - attachments_needed
+      - attachment_roles
+      - human_review_points
+
+  skeleton_validation:
+    single_core_goal_only_one: true
+    main_workflow_must_be_clear: true
+    output_format_must_exist: true
+    output_content_must_be_specific: true
+    attachments_needed_range: [4, 8]
+    attachment_roles_must_explain_each: true
+    key_constraints_required:
+      - 任务目标约束
+      - 数据事实/来源约束
+      - 产物格式约束
+    extra_constraints:
+      - 计算口径
+      - 时间锚点
+      - 禁止编造
+      - 失败时如何处理
+
+  topic_field_rules:
+    - 题面是一整段自然表达，不分板块，不空行，不用"背景：""任务要求："等标签。
+    - 题面可以比L1更长，但每一段都在推进流程。
+    - 人物和数字自然嵌入事件叙述中，不写"角色：XXX，年薪：XXX"这种字段式罗列。
+    - 附件按分析维度分组说明用途（"附件1至2支撑X维度；附件3至4支撑Y维度"），禁止逐个介绍。
+    - 题面不过度喂信息——留出模型自行判断、核验、拆解的空间。
+    - 如果任务需要计算，必须给出口径要求、分母分子、单位、异常值处理或保留位数。
+    - 如果任务需要文件产物，必须说明文件名、格式和主要内容模块。
+    - 如果资料不足，必须要求模型标注缺口，不得编造。
+    - 不能为了堆附件把任务写乱。
+    - 不能同时塞入"产品设计、技术选型、市场分析、需求分析"等多个平级任务。
+    - 每题只围绕一个主流程。
+
+  recommended_structure:
+    - "1. 真实事件切入 — 具体人物+具体时间/地点+具体数字，人物信息自然嵌入场景。"
+    - "2. 材料状态 — 附件按分析维度分组，说明几份材料分别覆盖哪几个维度。"
+    - "3. 核心流程任务 — 唯一主任务，可自然拆成几个分析环节，都服务于同一交付目标。"
+    - "4. 关键约束 — 只写真正影响决策的红线，每条有具体数字或具体后果。"
+    - "5. 产物要求 — 文件名+格式+主要章节/模块列表。"
+    - "6. 不确定信息处理 — 数据不足时标注缺口，不得编造。"

@@ -1,0 +1,41 @@
+# v3.3: 附件质量评分规则
+
+score:
+  download_availability: 15
+  format_validity: 10
+  text_extractability: 15
+  source_authority: 15
+  time_validity: 10
+  domain_relevance: 20
+  data_density: 10
+  task_support: 5
+
+thresholds:
+  min_total_score_to_use: 70
+  min_relevance_score: 65
+  min_extracted_chars: 200
+  preferred_extracted_chars: 2000
+
+hard_reject:
+  - "download_failed"
+  - "real_file_type_mismatch"
+  - "extracted_chars_below_200"
+  - "weak_relevance"
+  - "content_is_navigation_page"
+  - "file_is_placeholder"
+  - "duplicate_attachment"
+  - "source_blacklisted"
+
+data_density_indicators:
+  - "数字"
+  - "年份"
+  - "地域"
+  - "政策条款"
+  - "统计指标"
+  - "案例"
+  - "表格"
+  - "图表"
+  - "企业名称"
+  - "产品名称"
+  - "监管状态"
+  - "财务指标"

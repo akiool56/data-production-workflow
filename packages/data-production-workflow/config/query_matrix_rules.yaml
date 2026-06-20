@@ -1,0 +1,57 @@
+# v3.3: 查询矩阵规则 — 行业词×场景词×文件词×年份词×来源词×站点限定词×排除词
+
+query_levels:
+  level_1_authoritative_cn:
+    description: 中文权威源优先
+    examples:
+      - "{行业词} {场景词} 报告 filetype:pdf {年份}"
+      - "{行业词} {场景词} 白皮书 filetype:pdf {年份}"
+      - "{行业词} {场景词} 统计公报 filetype:pdf {年份}"
+      - "{行业词} {场景词} 政策 指引 filetype:pdf {年份}"
+      - "{行业词} {场景词} 年报 filetype:pdf {年份}"
+
+  level_2_site_limited:
+    description: 站点限定搜索
+    examples:
+      - "{行业词} {场景词} filetype:pdf site:gov.cn"
+      - "{行业词} {场景词} filetype:pdf site:caict.ac.cn"
+      - "{行业词} {场景词} filetype:pdf site:sse.com.cn"
+      - "{行业词} {场景词} filetype:pdf site:szse.cn"
+      - "{行业词} {场景词} filetype:pdf site:edu.cn"
+      - "{行业词} {场景词} filetype:pdf site:org.cn"
+
+  level_3_data_source:
+    description: 数据和规则源搜索
+    examples:
+      - "{目标公司} 年报 PDF"
+      - "{目标公司} 招股书 问询回复 PDF"
+      - "{平台名} 规则 禁用语"
+      - "{城市} 统计公报 PDF"
+      - "{产品名} 注册证 NMPA"
+      - "{法规名} 现行有效"
+
+  level_4_competitor_and_case:
+    description: 竞品和案例搜索
+    examples:
+      - "{竞品名} {场景词} 官方发布"
+      - "{竞品名} 财报 {场景词}"
+      - "{竞品名} 会员体系 促销"
+      - "{竞品名} 门店 快闪 集合店"
+      - "{竞品名} 开发者复盘"
+
+  level_5_english_backup:
+    description: 英文备用，优先级最低
+    examples:
+      - "{english_industry_term} market report pdf {year}"
+      - "{english_company} annual report {english_topic}"
+      - "{english_topic} adoption report Gartner IDC Forrester"
+
+constraints:
+  min_queries_per_topic: 30
+  max_queries_per_topic: 60
+  chinese_queries_ratio_min: 0.80
+  site_limited_queries_ratio_min: 0.40
+  english_queries_ratio_max: 0.15
+  must_include_filetype_pdf_ratio_min: 0.50
+  must_include_xlsx_csv_when_task_is_data_table: true
+  max_foreign_attachments_per_batch: 1

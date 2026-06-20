@@ -1,0 +1,144 @@
+# v3.3: L2流程型任务骨架模板 — 流程骨架，不是固定题面模板
+# 注意：这是骨架结构，写题时不能照抄句式
+
+archetypes:
+  legal_compensation_path:
+    flow:
+      - 事实整理
+      - 主体关系认定
+      - 规则适用
+      - 类案对照
+      - 路径比较
+      - 金额测算
+      - 最优主张顺序
+      - Word报告
+    typical_attachments:
+      - 法律法规
+      - 地方政策
+      - 典型案例
+      - 事实材料
+      - 赔偿标准
+      - 测算参数
+
+  education_system_reform:
+    flow:
+      - 危机诊断
+      - 理念提炼
+      - 评价工具设计
+      - 专业能力图谱
+      - 学分机制
+      - 校企认证
+      - 路线图
+      - 风险预案
+      - Word战略报告
+    typical_attachments:
+      - 高教AI报告
+      - 学生评价案例
+      - 课程改革材料
+      - 专业课程改革论文
+      - 认证体系文件
+      - 企业需求材料
+
+  personal_real_estate_decision:
+    flow:
+      - 家庭资产梳理
+      - 限购政策判断
+      - 贷款套数认定
+      - 税费测算
+      - 方案对比
+      - 资金衔接
+      - 时间计划
+      - Word决策报告
+    typical_attachments:
+      - 限购政策
+      - 贷款政策
+      - 契税政策
+      - 公积金规则
+      - 区域价格资料
+      - 家庭资金表
+
+  operations_growth_review:
+    flow:
+      - 数据口径统一
+      - 活动规则梳理
+      - 指标异常定位
+      - 用户分层
+      - 竞品对照
+      - 归因拆解
+      - 策略调整
+      - Markdown或XLSX复盘
+    typical_attachments:
+      - 运营数据表
+      - 活动规则
+      - 用户分层表
+      - 竞品资料
+      - 行业报告
+      - 复盘模板
+
+  investment_due_diligence:
+    flow:
+      - 标的基础数据整理
+      - 财务口径核查
+      - 行业对标
+      - 监管或政策核查
+      - 估值敏感性
+      - 风险条款
+      - 投资建议
+      - DOCX报告和XLSX测算
+    typical_attachments:
+      - 年报
+      - 审计报告
+      - 问询回复
+      - 行业报告
+      - 内部测算表
+      - 交易条款
+
+  html_dashboard_or_demo:
+    flow:
+      - 需求梳理
+      - 数据表解析
+      - 页面结构设计
+      - 交互状态设计
+      - 图表或组件实现
+      - 空状态和错误状态
+      - 可打开HTML
+      - 验收清单
+    typical_attachments:
+      - 数据表
+      - 品牌规范
+      - 页面截图
+      - 交互需求
+      - 指标口径
+      - 示例页面
+
+  policy_compliance_workflow:
+    flow:
+      - 政策条款梳理
+      - 业务现状对照
+      - 风险敞口识别
+      - 整改措施分级
+      - 责任分工
+      - 时间节点
+      - DOCX合规报告 + XLSX风险清单
+    typical_attachments:
+      - 政策法规原文
+      - 地方监管口径
+      - 业务数据
+      - 历史处罚案例
+      - 合规自查模板
+
+  financial_analysis_workflow:
+    flow:
+      - 财务报表数据提取
+      - 关键指标计算
+      - 行业对标分析
+      - 异常项识别
+      - 情景假设
+      - 估值或评级判断
+      - XLSX测算模型 + DOCX分析报告
+    typical_attachments:
+      - 年报或审计报告
+      - 行业基准数据
+      - 估值参数
+      - 可比公司数据
+      - 监管指引文件

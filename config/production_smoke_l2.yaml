@@ -1,0 +1,92 @@
+# 数据生产流水线 — L2 流程型首轮真实生产验证 (Smoke Test)
+# 用于验证 L2 流程型全链路：搜索→附件→L2骨架→L2题面→L2步骤→L2checklist→质检→输出
+# batch_size=1 即最小闭环真实验证
+
+# ============================================================
+# 运行模式
+# ============================================================
+mode: l2                    # L2流程型（多附件、多约束、多产物、关键判断人把关）
+batch_size: 1               # 烟雾测试：仅生成1题验证全链路
+start_uid: 1                # 起始UID编号
+batch_name: "L2首跑_0619"   # 批次名称
+seed: 44                    # 随机种子，确保可复现
+
+# ============================================================
+# 搜索配置
+# ============================================================
+search:
+  enabled: true                     # 使用真实搜索
+  engine: "multi_source"            # 多源搜索
+  max_queries: 10                   # 查询矩阵最大query数（烟雾测试减少量）
+  n_target_attachments: 4           # 目标附件数（L2最少4个，烟雾测试取最小值）
+  max_foreign: 1                    # 每批最大外国附件数
+  score_threshold: 45               # 权威域名通过阈值
+  enable_visited_domains: true      # 启用域名去重
+  enable_search_log: true           # 记录搜索日志到 data/search_logs/
+
+# ============================================================
+# 附件配置
+# ============================================================
+attachments:
+  download: true                    # 真实下载附件
+  validate_header: true             # 文件头验证（PDF以%PDF开头）
+  validate_content: true            # 内容质量验证
+  dedup: true                       # 三层去重（SHA256/SimHash/Jaccard）
+  build_document_card: true         # 生成Document Card结构化卡片
+  content_reading: true             # 实际读取PDF/HTML/XLSX内容
+  min_content_chars: 100            # 最小内容字符数
+  log_pool: true                    # 记录附件池到 data/source_pool/
+
+# ============================================================
+# 题目生成配置
+# ============================================================
+generation:
+  topic_design: true                # 基于真实附件设计场景
+  skeleton_first: true              # 骨架→写作分离
+  temperature_min: 0.78             # 最低温度
+  temperature_max: 0.95             # 最高温度
+  min_chars: 200                    # 题目最小字数
+  max_chars: 1500                   # L2题面最大字数（含约束）
+  single_paragraph: true            # 一整段自然连接
+
+# ============================================================
+# 质量检测配置
+# ============================================================
+quality:
+  ai_smell_detection: true          # AI感检测（30硬禁词+11模板句+7软警告）
+  topic_quality_check: true         # 内容质量规则检测
+  diversity_check: true             # 同批次去重检测
+  self_check: false                 # L2自检由L2Workflow内部控制，外部不自检
+  format_normalization: true        # 格式规范化
+  attachment_url_fix: true          # L列附件URL修复
+  strict_mode: true                 # 严格模式：质检不通过记录为失败
+
+# ============================================================
+# 输出配置
+# ============================================================
+output:
+  csv: true                         # 生成飞书导入CSV
+  json: true                        # 生成完整数据JSON
+  folder_per_question: true         # 每题独立文件夹
+  batch_summary: true               # 生成批次汇总
+  production_report: true           # 生成Production Run Report
+  output_dir: "data/outputs/"       # 输出目录
+  batch_logs_dir: "data/batch_logs/" # 批次日志目录
+
+# ============================================================
+# 失败处理
+# ============================================================
+error_handling:
+  fail_fast: false                  # 单题失败不中断整批
+  record_all_failures: true         # 记录所有失败详情
+  no_silent_failures: true          # 不允许静默失败
+  exit_code_on_failure: true        # 有失败时返回非0 exit code
+
+# ============================================================
+# LLM配置
+# ============================================================
+llm:
+  temperature_randomize: true       # 每题独立温度随机化
+  max_retries: 3                    # API调用最大重试次数
+  retry_delay: 2                    # 重试间隔（秒）
+  timeout: 120                      # 请求超时（秒）

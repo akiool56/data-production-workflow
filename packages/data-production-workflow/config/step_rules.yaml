@@ -1,0 +1,30 @@
+# v3.3: 做题关键步骤规则
+
+step_rules:
+  min_count: 5
+  max_count: 8
+  numbering: "1."
+  one_sentence_each: true
+  no_firstly_secondly_finally: true
+
+required_flow:
+  - "明确对象和约束"
+  - "提取附件或内部资料"
+  - "检索公开资料或竞品信息"
+  - "核验关键事实"
+  - "建立判断框架"
+  - "完成比较、归因或风险判断"
+  - "输出结论和限制条件"
+
+if_attachment_exists:
+  must_include:
+    - "从附件提取有效信息"
+    - "用公开资料交叉核验"
+
+forbidden:
+  - "'进行自检'作为空泛步骤"
+  - "'整理输出'作为无内容步骤"
+  - "步骤少于5条"
+  - "步骤超过8条"
+  - "与题目核心任务无关"
+  - "先给结论再找证据"

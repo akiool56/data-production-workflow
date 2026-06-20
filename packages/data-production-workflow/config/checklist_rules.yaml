@@ -1,0 +1,26 @@
+# v3.3: 打分checklist规则
+
+checklist_rules:
+  min_count: 7
+  max_count: 9
+  all_start_with: "是否"
+  must_match_steps: true
+  must_be_evaluable: true
+
+required_dimensions:
+  - "是否覆盖核心任务"
+  - "是否使用题目关键内部数据"
+  - "是否正确使用附件或公开资料"
+  - "是否完成关键比较、归因或风险判断"
+  - "是否区分事实、推断、不确定信息"
+  - "是否给出明确结论"
+  - "是否避免编造数据、链接、法规、附件、企业信息"
+  - "是否保持产物格式一致"
+
+forbidden:
+  - "全是流程空话"
+  - "只有'是否结构完整'"
+  - "没有答案预期"
+  - "没有结合题目关键数字或约束"
+  - "没有防幻觉条款"
+  - "没有附件使用要求"

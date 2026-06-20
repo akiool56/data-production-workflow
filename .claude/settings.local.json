@@ -1,0 +1,15 @@
+{
+  "enabledMcpjsonServers": [
+    "tavily",
+    "pdf-it",
+    "playwright",
+    "firecrawl",
+    "exa"
+  ],
+  "permissions": {
+    "allow": [
+      "Bash(rm -rf \"output/L1批次_演示0615\" \"output/_temp_dl\")",
+      "Bash(PYTHONIOENCODING=utf-8 python -u pipeline.py --n 3 --batch \"L1批次_演示0615\" --seed 42)"
+    ]
+  }
+}

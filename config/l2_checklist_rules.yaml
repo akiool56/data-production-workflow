@@ -1,0 +1,45 @@
+# v3.3: L2流程型打分checklist规则
+
+l2_checklist_rules:
+  required: true
+  min_count: 7
+  max_count: 10
+  all_start_with: "是否"
+  must_have_expected_answer: true
+  must_match_topic_not_task_type: true
+
+  required_dimensions:
+    - "是否完成题目主流程"
+    - "是否正确使用指定附件"
+    - "是否跨附件核验关键事实"
+    - "是否识别附件冲突、缺口或过期信息"
+    - "是否完成指定产物"
+    - "是否产物格式可编辑、可打开、可继续修改"
+    - "是否完成计算、公式、口径或字段要求"
+    - "是否区分事实、推断、不确定信息"
+    - "是否避免编造数据、附件、链接、法规、API、执行结果"
+    - "是否给出明确结论或下一步动作"
+
+  product_specific:
+    docx:
+      - "是否有清晰章节"
+      - "是否包含核心表格、证据说明和风险边界"
+    xlsx:
+      - "是否包含来源表、假设表、测算表和汇总表"
+      - "是否公式可追溯，没有把应计算内容写死为静态值"
+    html:
+      - "是否可打开、交互正常、移动端可读"
+      - "是否包含空状态、错误状态或筛选状态"
+    pptx:
+      - "是否适合汇报场景"
+      - "是否包含结论页、证据页、方案页和执行页"
+    json:
+      - "是否字段完整、结构规范、可被程序读取"
+
+  forbidden:
+    - checklist写"是否符合L2流程型"等无关描述。
+    - checklist只检查格式不检查内容。
+    - checklist没有答案预期。
+    - checklist不提附件使用。
+    - checklist不提防幻觉。
+    - checklist和题目要求脱节。

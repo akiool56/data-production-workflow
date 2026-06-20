@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Node (EvidenceFlow Studio)
+node_modules/
+.next/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Data - raw downloads can be large
+data/raw_downloads/
+data/sync_backups/
+attachments_pool/
+
+# Temp
+temp_downloads/
+temp/
+*.log
+logs/temp/
+
+# Production outputs (auto-generated, not part of source)
+data/outputs/
+data/batch_logs/
+data/search_logs/
+data/source_pool/
+data/attachment_history/
+output/
+packages/data-production-workflow/output/
+
+# Temp downloads
+packages/data-production-workflow/output/_temp_dl/
+temp_downloads/
+_temp_dl/
+
+# Runtime state
+visited_domains.json
+packages/data-production-workflow/visited_domains.json
+
+# EvidenceFlow Studio build
+evidenceflow-studio/apps/web/.next/
+evidenceflow-studio/apps/web/node_modules/
+evidenceflow-studio/.venv/
+
+# Test cache
+.pytest_cache/

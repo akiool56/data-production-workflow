@@ -1,0 +1,243 @@
+# v3.3: 8大分类搜索域 + 房地产，含优先源和站点限定
+categories:
+  互联网与平台业务:
+    priority_sources:
+      - CNNIC
+      - 信通院
+      - QuestMobile
+      - 艾瑞咨询
+      - 国家数据局
+      - 工信部
+      - 商务部
+    site_limits:
+      - cnnic.cn
+      - caict.ac.cn
+      - gov.cn
+      - com.cn
+      - org.cn
+    search_terms_cn:
+      - "中国互联网发展统计报告"
+      - "中国互联网平台经济 行业报告"
+      - "电商平台 用户运营 数据分析 报告"
+      - "平台型企业 增长策略 研究报告"
+    search_terms_en:
+      - "China internet platform economy report"
+      - "e-commerce platform user growth report"
+
+  科技软件与AI工作流:
+    priority_sources:
+      - 信通院
+      - 工信部
+      - 国家数据局
+      - Gartner
+      - IDC
+      - Forrester
+      - Microsoft
+      - Salesforce
+      - ServiceNow
+      - Adobe
+    site_limits:
+      - caict.ac.cn
+      - miit.gov.cn
+      - gov.cn
+      - microsoft.com
+      - salesforce.com
+      - servicenow.com
+      - adobe.com
+    search_terms_cn:
+      - "中国人工智能发展报告"
+      - "中国AI行业 发展报告"
+      - "企业软件 SaaS 市场研究"
+      - "AI Agent 技术白皮书 信通院"
+    search_terms_en:
+      - "China AI industry report"
+      - "enterprise SaaS market analysis"
+
+  游戏与互动内容:
+    priority_sources:
+      - 游戏工委
+      - 伽马数据
+      - 中国音数协
+      - Newzoo
+      - Steam
+      - 游戏公司官方开发者日志
+    site_limits:
+      - cgigc.com.cn
+      - gov.cn
+      - org.cn
+      - com.cn
+    search_terms_cn:
+      - "中国游戏产业报告"
+      - "移动游戏 市场研究 报告"
+      - "游戏行业 用户分析 数据报告"
+      - "游戏产业 年度报告"
+    search_terms_en:
+      - "China gaming industry annual report"
+      - "mobile gaming market report"
+
+  品牌市场与电商零售:
+    priority_sources:
+      - 商务部
+      - 国家市场监管总局
+      - 中国消费者协会
+      - 尼尔森
+      - 贝恩
+      - 艾瑞
+      - 巨量引擎
+      - 小红书蒲公英
+      - 抖音电商学习中心
+      - 京东
+      - 天猫
+    site_limits:
+      - mofcom.gov.cn
+      - samr.gov.cn
+      - gov.cn
+      - com.cn
+      - org.cn
+    search_terms_cn:
+      - "中国电子商务报告"
+      - "中国电商零售 行业报告"
+      - "品牌营销 消费者洞察 研究报告"
+      - "内容电商 直播电商 市场分析"
+    search_terms_en:
+      - "China e-commerce retail market report"
+      - "brand marketing consumer insights report"
+
+  投资战略、专业服务与企业经营:
+    priority_sources:
+      - 证监会
+      - 上交所
+      - 深交所
+      - 港交所
+      - 公司年报
+      - 招股书
+      - 问询回复
+      - 麦肯锡
+      - BCG
+      - 贝恩
+      - 德勤
+      - 普华永道
+      - 安永
+    site_limits:
+      - csrc.gov.cn
+      - sse.com.cn
+      - szse.cn
+      - hkexnews.hk
+      - com.cn
+      - gov.cn
+    search_terms_cn:
+      - "中国企业战略 管理咨询 行业报告"
+      - "上市公司年报"
+      - "投资分析 行业研究 年度报告"
+      - "供应链管理 企业数字化转型"
+    search_terms_en:
+      - "China investment strategy report"
+      - "management consulting market analysis"
+
+  金融服务与财富投研:
+    priority_sources:
+      - 央行
+      - 金融监管总局
+      - 证监会
+      - 中基协
+      - 中证协
+      - 交易所
+      - 银行年报
+      - 券商研报摘要
+    site_limits:
+      - pbc.gov.cn
+      - nfra.gov.cn
+      - csrc.gov.cn
+      - amac.org.cn
+      - gov.cn
+    search_terms_cn:
+      - "中国金融稳定报告"
+      - "中国金融行业 年度报告"
+      - "财富管理 投研分析 市场报告"
+      - "证券投资 基金行业 研究报告"
+    search_terms_en:
+      - "China financial services report"
+      - "wealth management market analysis"
+
+  教育科研与生命科学:
+    priority_sources:
+      - 教育部
+      - 国家卫健委
+      - 国家药监局
+      - CMDE
+      - WHO
+      - Nature
+      - arXiv
+      - 高校官网
+      - 医学期刊
+    site_limits:
+      - moe.gov.cn
+      - nmpa.gov.cn
+      - cmde.org.cn
+      - nhc.gov.cn
+      - edu.cn
+      - gov.cn
+      - arxiv.org
+    search_terms_cn:
+      - "中国教育事业发展统计"
+      - "中国教育行业 研究报告"
+      - "生命科学 医药研发 行业报告"
+      - "高等教育 学术研究 发展报告"
+    search_terms_en:
+      - "China education sector report"
+      - "life sciences pharma market report"
+
+  法律、政务与公共服务:
+    priority_sources:
+      - 国务院
+      - 司法部
+      - 全国人大
+      - 最高法
+      - 最高检
+      - 地方政府
+      - 政务服务平台
+    site_limits:
+      - gov.cn
+      - npc.gov.cn
+      - court.gov.cn
+      - moj.gov.cn
+    search_terms_cn:
+      - "中国政府工作报告"
+      - "中国政府政策 法规研究"
+      - "法律服务 行业分析 研究报告"
+      - "公共数据 政府信息公开 报告"
+    search_terms_en:
+      - "China legal services market report"
+      - "government policy analysis report"
+
+  房地产与大宗资产:
+    priority_sources:
+      - 发改委
+      - 自然资源部
+      - 住建部
+      - 地方政府规划
+      - 地方统计局
+      - 交易所REITs公告
+      - 上市公司年报
+      - CBRE
+      - JLL
+      - 戴德梁行
+      - 仲量联行
+      - 高力国际
+    site_limits:
+      - ndrc.gov.cn
+      - mnr.gov.cn
+      - mohurd.gov.cn
+      - stats.gov.cn
+      - sse.com.cn
+      - szse.cn
+      - gov.cn
+      - com.cn
+    search_terms_cn:
+      - "房地产市场 年度报告"
+      - "商业地产 大宗交易 季度报告"
+      - "中国房地产 行业报告"
+      - "保障性住房 城市更新"
+    search_terms_en:
+      - "China real estate market report"
+      - "commercial property investment report"

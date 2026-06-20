@@ -1,0 +1,67 @@
+# v3.3: 来源黑名单
+
+hard_blacklist:
+  - google.com
+  - facebook.com
+  - x.com
+  - twitter.com
+  - instagram.com
+  - bloomberg.com
+  - wsj.com
+  - nytimes.com
+  - zhihu.com
+  - weibo.com
+  - baijiahao.baidu.com
+  - mp.weixin.qq.com
+  - doc88.com
+  - wenku.baidu.com
+  - book118.com
+  - max.book118.com
+  - renrendoc.com
+  - taodocs.com
+  - pdf.marketpublishers.com
+  - slideshare.net
+  - scribd.com
+  - coursehero.com
+  - chegg.com
+  - ft.com
+
+soft_blacklist:
+  - 新闻聚合站
+  - 论坛
+  - 博客
+  - 自媒体
+  - 复制转载站
+  - 下载资源站
+  - 需要登录页
+  - 需要付费页
+
+media_blocked_domains:
+  - news.qq.com
+  - news.163.com
+  - news.sina.com.cn
+  - news.sohu.com
+  - thepaper.cn
+  - 36kr.com
+  - huxiu.com
+  - jiemian.com
+  - cb.com.cn
+  - toutiao.com
+  - bilibili.com
+  - xueqiu.com
+  - cls.cn
+  - sohu.com
+  - sina.com.cn
+  - qq.com
+  - 163.com
+  - ifeng.com
+  - finance.sina.com.cn
+  - dianzibao.cb.com.cn
+
+skip_rules:
+  - 明显不是文件页且无正文价值
+  - 只有标题没有正文
+  - 网页导航链接占比超过30%
+  - 内容抽取少于200字
+  - 与题目领域弱相关
+  - 文件格式伪装

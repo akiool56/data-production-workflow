@@ -1,0 +1,55 @@
+# v3.3: L1/L2 workflow profile system
+# L1 = 探索型快评 | L2 = 流程型可交付工作流
+# 两条路线共用底层搜索/附件池/去重/DocumentCard/相似度/导出
+
+default_mode: l2
+
+profiles:
+  l1:
+    enabled: true
+    frozen: true
+    description: L1探索型 — 快速检索/理解/汇总/初步判断
+    workflow_class: L1Workflow
+    config_files:
+      - l1_profile.yaml
+    shared_services:
+      - search_router
+      - attachment_pool
+      - attachment_dedup
+      - document_card
+      - similarity_guard
+      - export_service
+      - llm_client
+      - ai_smell_detector
+
+  l2:
+    enabled: true
+    frozen: false
+    description: L2流程型 — AI嵌入真实业务流程，关键判断人把关
+    workflow_class: L2Workflow
+    config_files:
+      - l2_profile.yaml
+      - l2_topic_rules.yaml
+      - l2_attachment_rules.yaml
+      - l2_product_rules.yaml
+      - l2_step_rules.yaml
+      - l2_checklist_rules.yaml
+      - l2_quality_rules.yaml
+      - l2_style_rules.yaml
+      - l2_task_archetypes.yaml
+    shared_services:
+      - search_router
+      - attachment_pool
+      - attachment_dedup
+      - document_card
+      - similarity_guard
+      - export_service
+      - llm_client
+      - ai_smell_detector
+
+router_rules:
+  explicit_mode_first: true
+  default_mode: l2
+  allow_l1_fallback: true
+  do_not_apply_l2_rules_to_l1: true
+  do_not_apply_l1_length_rules_to_l2: true
