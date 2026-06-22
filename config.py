@@ -1,8 +1,20 @@
 """
 二期数据生产流水线 - 配置文件 (L2流程型为主)
 核心改动：8个新一级类目优先、L2题型、真实附件获取、自然语言表达
+
+安全提示：API Key 优先从环境变量读取，也支持 .env 文件。
+不要将真实密钥提交到 Git。
 """
 import os
+
+# 自动加载 .env 文件（如果存在且 python-dotenv 已安装）
+try:
+    from dotenv import load_dotenv
+    _dotenv_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), '.env')
+    if os.path.exists(_dotenv_path):
+        load_dotenv(_dotenv_path)
+except ImportError:
+    pass  # python-dotenv 未安装时静默跳过，仅使用环境变量
 
 # ============================================================
 # API 配置
